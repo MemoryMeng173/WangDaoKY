@@ -1,0 +1,1 @@
+{"name":"Local: main","url":"c:\\Users\\LENOVO\\Desktop\\编程文件\\WangDaoKY\\main.cpp","tests":[{"id":1722260278327,"input":"10 \n1 2 3 4 6 6 6 7 8 -6 -1","output":""},{"id":1722351673341,"input":"","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\LENOVO\\Desktop\\编程文件\\WangDaoKY\\main.cpp","group":"local","local":true}
